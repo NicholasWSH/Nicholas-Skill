@@ -123,6 +123,8 @@ Describe what you're building at a high level. 2-3 paragraphs + a simple user fl
 - [Capability 3] — [why it matters]
 ```
 
+**Next (optional):** After defining the solution overview, use the `prototype-design` skill to generate page-by-page UI screens for the flow. Especially useful before a UI review session — each screen gets its own frame, no interactions stacked on one canvas.
+
 ---
 
 ## Phase 6: Success Metrics
@@ -250,6 +252,7 @@ Flag items that need a separate technical design doc before implementation start
 - `problem-statement` — Structured problem framing with evidence
 - `user-story` — User stories with acceptance criteria
 - `epic-breakdown-advisor` — Epic splitting using 9 patterns
+- `prototype-design` — Page-by-page UI screen generation (Pencil + HTML)
 
 ### Optional extensions (not yet built — available as future add-ons)
 - `tam-sam-som-calculator` — Market sizing for 0-to-1 product PRDs
